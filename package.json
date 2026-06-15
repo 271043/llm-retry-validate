@@ -1,0 +1,55 @@
+{
+  "name": "llm-retry-validate",
+  "version": "1.0.0",
+  "description": "Validate LLM output against Zod schemas with automatic smart retry on validation failure",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --clean",
+    "dev": "tsup src/index.ts --format esm --dts --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "zod": ">=3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^2.0.0",
+    "zod": "^3.22.0"
+  },
+  "keywords": [
+    "llm",
+    "zod",
+    "validation",
+    "retry",
+    "ai",
+    "openai",
+    "anthropic",
+    "schema"
+  ],
+  "author": "sharp",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/271043/llm-retry-validate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/271043/llm-retry-validate/issues"
+  },
+  "homepage": "https://github.com/271043/llm-retry-validate#readme"
+}
